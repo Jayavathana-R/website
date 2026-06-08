@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admissions & Fees | Jamuna Training Institute</title>
+    <meta
+      name="description"
+      content="Learn about our admission process, fee structure, and submit your student application to Jamuna Training Institute."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Jamuna Training Institute home">
+        <span class="brand-mark">J</span>
+        <span>
+          <strong>Jamuna Training Institute</strong>
+          <small>Learn. Practice. Grow.</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Home</button>
+          <div class="dropdown-content">
+            <a href="index.html#home">Overview</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#facilities">Facilities</a>
+            <a href="index.html#notices">Notices</a>
+            <a href="index.html#gallery">Gallery</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Courses</button>
+          <div class="dropdown-content">
+            <a href="courses.html#courses">Courses Offered</a>
+            <a href="courses.html#faculty">Faculty</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger active" type="button" aria-expanded="false">Admissions</button>
+          <div class="dropdown-content">
+            <a href="admissions.html#admissions">Process</a>
+            <a href="admissions.html#fees">Fees Structure</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Contact</button>
+          <div class="dropdown-content">
+            <a href="contact.html#contact">Office Details</a>
+            <a href="contact.html#contact">Enquiry Form</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section" id="admissions">
+        <div class="section-heading">
+          <p class="eyebrow">Admissions</p>
+          <h2>Admission process</h2>
+        </div>
+        <div class="process">
+          <div>
+            <span>01</span>
+            <h3>Enquiry</h3>
+            <p>Student or parent contacts the institute and shares course requirements.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <h3>Counselling</h3>
+            <p>Our team suggests the right course, batch timing, duration, and fee plan.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <h3>Registration</h3>
+            <p>Submit student details, ID proof, photo, previous mark sheet, and fee receipt.</p>
+          </div>
+          <div>
+            <span>04</span>
+            <h3>Class Start</h3>
+            <p>Student receives timetable, materials, attendance rules, and mentor details.</p>
+          </div>
+        </div>
+        <div style="margin-top: 48px; display: flex; justify-content: center;">
+          <button class="button primary" type="button" data-open-application>Apply Now</button>
+        </div>
+      </section>
+
+      <section class="section muted" id="fees">
+        <div class="section-heading">
+          <p class="eyebrow">Fees</p>
+          <h2>Fees structure</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Course</th>
+                <th>Duration</th>
+                <th>Mode</th>
+                <th>Fee</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Python Programming</td>
+                <td>3 Months</td>
+                <td>Offline / Online</td>
+                <td>₹3,500</td>
+              </tr>
+              <tr>
+                <td>Web Development</td>
+                <td>3 Months</td>
+                <td>Offline / Online</td>
+                <td>₹4,000</td>
+              </tr>
+              <tr>
+                <td>AI & Machine Learning</td>
+                <td>4 Months</td>
+                <td>Offline / Online</td>
+                <td>₹5,500</td>
+              </tr>
+              <tr>
+                <td>Data Analytics</td>
+                <td>3 Months</td>
+                <td>Offline / Online</td>
+                <td>₹4,500</td>
+              </tr>
+              <tr>
+                <td>Java Programming</td>
+                <td>3 Months</td>
+                <td>Offline / Online</td>
+                <td>₹3,800</td>
+              </tr>
+              <tr>
+                <td>Cloud & DevOps Basics</td>
+                <td>2 Months</td>
+                <td>Offline / Online</td>
+                <td>₹3,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="application-modal" aria-labelledby="application-title">
+      <form class="application-form">
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow">Application form</p>
+            <h2 id="application-title">Student Admission Application</h2>
+          </div>
+          <button class="modal-close" type="button" data-close-application aria-label="Close application form">
+            X
+          </button>
+        </div>
+
+        <div class="form-block">
+          <h3>Student Details</h3>
+          <div class="form-grid">
+            <label>
+              Student Name
+              <input type="text" name="student_name" placeholder="Enter full name" required />
+            </label>
+            <label>
+              Date of Birth
+              <input type="date" name="date_of_birth" required />
+            </label>
+            <label>
+              Gender
+              <select name="gender" required>
+                <option value="">Select gender</option>
+                <option>Female</option>
+                <option>Male</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>
+              Current Class / Qualification
+              <input type="text" name="qualification" placeholder="Example: Class 10" required />
+            </label>
+          </div>
+        </div>
+
+        <div class="form-block">
+          <h3>Email and Course Details</h3>
+          <div class="form-grid">
+            <label>
+              Email Address
+              <input type="email" name="email" placeholder="student@example.com" required />
+            </label>
+            <label>
+              Course Applying For
+              <select name="course" required>
+                <option value="">Select course</option>
+                <option>Python Programming</option>
+                <option>Web Development</option>
+                <option>Java Programming</option>
+                <option>Data Analytics</option>
+                <option>AI & Machine Learning</option>
+                <option>Cloud & DevOps Basics</option>
+              </select>
+            </label>
+            <label>
+              Preferred Batch
+              <select name="batch" required>
+                <option value="">Select batch</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+                <option>Weekend</option>
+              </select>
+            </label>
+            <label>
+              Expected Joining Date
+              <input type="date" name="joining_date" required />
+            </label>
+            <label class="span-2">
+              Mode of Learning
+              <select name="learning_mode" required>
+                <option value="">Select mode</option>
+                <option>Online</option>
+                <option>Offline</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-block">
+          <h3>Address and Notes</h3>
+          <div class="form-grid">
+            <label class="span-2">
+              Full Address
+              <textarea name="address" rows="3" placeholder="Door no, street, area, city" required></textarea>
+            </label>
+            <label class="span-2">
+              Additional Notes
+              <textarea
+                name="notes"
+                rows="4"
+                placeholder="Mention previous marks, learning needs, or questions"
+              ></textarea>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="button primary" type="submit">Submit Application</button>
+          <button class="button light" type="button" data-close-application>Cancel</button>
+        </div>
+        <p class="application-note" role="status"></p>
+      </form>
+    </dialog>
+
+    <dialog class="next-step-modal" aria-labelledby="next-step-title">
+      <div class="next-step-content">
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow">Next step</p>
+            <h2 id="next-step-title">Admission Review and Payment</h2>
+          </div>
+          <button class="modal-close" type="button" data-close-next-step aria-label="Close admission next step">
+            X
+          </button>
+        </div>
+
+        <div class="next-step-summary">
+          <p class="next-step-message">Application details will appear here after submission.</p>
+        </div>
+
+        <div class="next-step-grid">
+          <article class="next-step-card validation-card">
+            <h3>Faculty Validation</h3>
+            <p>
+              Faculty will review the student's qualification, selected course, batch preference,
+              and joining date before confirming admission.
+            </p>
+            <ul>
+              <li>Course suitability check</li>
+              <li>Batch timing confirmation</li>
+              <li>Prerequisite guidance</li>
+              <li>Email confirmation from the institute</li>
+            </ul>
+            <button class="button primary" type="button" data-go-enquiry>Send Validation Enquiry</button>
+          </article>
+
+          <article class="next-step-card payment-card">
+            <h3>Payment Details</h3>
+            <p>Use this section after faculty approval. Replace these sample details with your real payment method.</p>
+            <div class="payment-details">
+              <p><strong>Payment Status:</strong> Pending faculty approval</p>
+              <p><strong>Mode:</strong> UPI / Bank transfer / Office payment</p>
+              <p><strong>UPI ID:</strong> add-your-upi-id@bank</p>
+              <p><strong>Note:</strong> Mention student name and course while paying.</p>
+            </div>
+            <button class="button light" type="button" data-close-next-step>Pay After Approval</button>
+          </article>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>Copyright 2026 Jamuna Training Institute. All rights reserved.</p>
+      <div>
+        <a href="admissions.html" class="active">Admissions</a>
+        <a href="#fees">Fees</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

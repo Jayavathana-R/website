@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Courses & Faculty | Jamuna Training Institute</title>
+    <meta
+      name="description"
+      content="Browse all IT training courses and meet our expert faculty members at Jamuna Training Institute."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Jamuna Training Institute home">
+        <span class="brand-mark">J</span>
+        <span>
+          <strong>Jamuna Training Institute</strong>
+          <small>Learn. Practice. Grow.</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Home</button>
+          <div class="dropdown-content">
+            <a href="index.html#home">Overview</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#facilities">Facilities</a>
+            <a href="index.html#notices">Notices</a>
+            <a href="index.html#gallery">Gallery</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger active" type="button" aria-expanded="false">Courses</button>
+          <div class="dropdown-content">
+            <a href="courses.html#courses">Courses Offered</a>
+            <a href="courses.html#faculty">Faculty</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Admissions</button>
+          <div class="dropdown-content">
+            <a href="admissions.html#admissions">Process</a>
+            <a href="admissions.html#fees">Fees Structure</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Contact</button>
+          <div class="dropdown-content">
+            <a href="contact.html#contact">Office Details</a>
+            <a href="contact.html#contact">Enquiry Form</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section muted" id="courses">
+        <div class="section-heading">
+          <p class="eyebrow">Courses</p>
+          <h2>Courses Offered</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card course-card" tabindex="0" data-open-courses data-course="python">
+            <h3>Python Programming</h3>
+            <p>Beginner-friendly programming course with practical coding, automation, and project work.</p>
+            <span>Python, logic, files, APIs</span>
+          </article>
+          <article class="card course-card" tabindex="0" data-open-courses data-course="web">
+            <h3>Web Development</h3>
+            <p>Build responsive websites and web apps using front-end and back-end fundamentals.</p>
+            <span>HTML, CSS, JavaScript, Node</span>
+          </article>
+          <article class="card course-card" tabindex="0" data-open-courses data-course="java">
+            <h3>Java Programming</h3>
+            <p>Strong programming foundation for college, interviews, and enterprise development.</p>
+            <span>Core Java, OOP, JDBC</span>
+          </article>
+          <article class="card course-card" tabindex="0" data-open-courses data-course="data">
+            <h3>Data Analytics</h3>
+            <p>Learn to clean, analyze, visualize, and present data for business decisions.</p>
+            <span>Excel, SQL, Python, Power BI</span>
+          </article>
+          <article class="card course-card" tabindex="0" data-open-courses data-course="ai">
+            <h3>AI & Machine Learning</h3>
+            <p>Hands-on introduction to AI concepts, ML models, prompts, and real-world AI tools.</p>
+            <span>AI, ML, GenAI, projects</span>
+          </article>
+          <article class="card course-card" tabindex="0" data-open-courses data-course="cloud">
+            <h3>Cloud & DevOps Basics</h3>
+            <p>Start with cloud platforms, Linux, Git, deployment basics, and DevOps workflow.</p>
+            <span>Cloud, Git, Linux, CI/CD</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="faculty">
+        <div class="section-heading">
+          <p class="eyebrow">Faculty</p>
+          <h2>Teaching team</h2>
+        </div>
+        <div class="card-grid faculty-grid">
+          <article class="card">
+            <h3>Founder / Director</h3>
+            <p>Institute management, academic planning, admissions, and parent coordination.</p>
+            <span>Replace with name</span>
+          </article>
+          <article class="card">
+            <h3>Programming Trainer</h3>
+            <p>Programming languages, problem solving, code reviews, and project guidance.</p>
+            <span>Replace with name</span>
+          </article>
+          <article class="card">
+            <h3>IT Trainer</h3>
+            <p>Practical lab training, coding assignments, software tools, and certification support.</p>
+            <span>Replace with name</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="course-modal" aria-labelledby="course-title">
+      <div class="course-modal-content">
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow">Course details</p>
+            <h2 id="course-title">Courses Offered at Jamuna Training Institute</h2>
+          </div>
+          <button class="modal-close" type="button" data-close-courses aria-label="Close course details">
+            X
+          </button>
+        </div>
+
+        <div class="course-detail-list">
+          <article class="course-detail" data-course-detail="python">
+            <h3>Python Programming</h3>
+            <p>A beginner-friendly programming course that teaches coding logic through hands-on examples and mini projects.</p>
+            <ul>
+              <li>Topics: syntax, loops, functions, files, modules, APIs, and project basics</li>
+              <li>Mode: Lab practice with coding assignments</li>
+              <li>Best for: Beginners, college students, and learners entering IT</li>
+            </ul>
+            <div class="course-extra">
+              <h4>What students learn</h4>
+              <p>Programming logic, problem solving, data handling, automation scripts, API usage, debugging, and small real-world projects.</p>
+              <h4>Uses</h4>
+              <p>Useful for automation, web backends, data analytics, AI/ML basics, scripting tasks, and technical interview preparation.</p>
+              <h4>Current trend</h4>
+              <p>Python remains one of the most useful starter languages because it connects strongly with AI, data science, automation, and cloud workflows.</p>
+            </div>
+          </article>
+          <article class="course-detail" data-course-detail="web">
+            <h3>Web Development</h3>
+            <p>Learn to build responsive websites and simple web applications from front end to backend basics.</p>
+            <ul>
+              <li>Topics: HTML, CSS, JavaScript, forms, responsive design, Node.js basics</li>
+              <li>Mode: Website builds, UI practice, and deployment guidance</li>
+              <li>Best for: Students who want portfolio projects and freelance-ready skills</li>
+            </ul>
+            <div class="course-extra">
+              <h4>What students learn</h4>
+              <p>Page structure, styling, layout, JavaScript interactions, form handling, backend API basics, hosting, and portfolio development.</p>
+              <h4>Uses</h4>
+              <p>Useful for building institute websites, business pages, landing pages, dashboards, personal portfolios, and entry-level web projects.</p>
+              <h4>Current trend</h4>
+              <p>Every business needs an online presence, so practical web development remains valuable for jobs, freelancing, internships, and startup projects.</p>
+            </div>
+          </article>
+          <article class="course-detail" data-course-detail="java">
+            <h3>Java Programming</h3>
+            <p>A strong programming course for object-oriented concepts, college syllabus support, and enterprise application basics.</p>
+            <ul>
+              <li>Topics: Core Java, OOP, collections, exceptions, JDBC, and mini projects</li>
+              <li>Mode: Coding practice with concept-based assignments</li>
+              <li>Best for: College students, placement preparation, and backend learners</li>
+            </ul>
+            <div class="course-extra">
+              <h4>What students learn</h4>
+              <p>Classes, objects, inheritance, interfaces, file handling, collections, database connectivity, and clean coding habits.</p>
+              <h4>Uses</h4>
+              <p>Useful for Android basics, backend development, enterprise software, college projects, and placement coding rounds.</p>
+              <h4>Current trend</h4>
+              <p>Java is still widely used in enterprise IT, banking systems, backend services, and interview preparation because of its OOP foundation.</p>
+            </div>
+          </article>
+          <article class="course-detail" data-course-detail="data">
+            <h3>Data Analytics</h3>
+            <p>Learn how to collect, clean, analyze, visualize, and explain data for business decisions.</p>
+            <ul>
+              <li>Topics: Excel, SQL, Python basics, charts, dashboards, and Power BI</li>
+              <li>Mode: Dataset practice and dashboard projects</li>
+              <li>Best for: Learners interested in analyst, MIS, and reporting roles</li>
+            </ul>
+            <div class="course-extra">
+              <h4>What students learn</h4>
+              <p>Data cleaning, spreadsheet formulas, SQL queries, Python data basics, visualization, reporting, and dashboard storytelling.</p>
+              <h4>Uses</h4>
+              <p>Useful for business reporting, sales analysis, student projects, office MIS work, dashboards, and data-driven decision making.</p>
+              <h4>Current trend</h4>
+              <p>Companies increasingly expect employees to understand data, dashboards, and business insights, even outside pure software roles.</p>
+            </div>
+          </article>
+          <article class="course-detail" data-course-detail="ai">
+            <h3>AI & Machine Learning</h3>
+            <p>A practical AI course covering machine learning fundamentals, GenAI tools, prompt skills, and beginner projects.</p>
+            <ul>
+              <li>Topics: AI basics, ML models, datasets, Python libraries, prompts, and GenAI workflow</li>
+              <li>Mode: Guided projects and tool-based learning</li>
+              <li>Best for: Students who already know basic Python or want to enter AI</li>
+            </ul>
+            <div class="course-extra">
+              <h4>What students learn</h4>
+              <p>AI concepts, supervised learning, model training basics, evaluation, prompt engineering, AI tool usage, and project presentation.</p>
+              <h4>Uses</h4>
+              <p>Useful for AI projects, automation ideas, data-based predictions, resume projects, productivity tools, and future tech careers.</p>
+              <h4>Current trend</h4>
+              <p>AI, big data, and technological literacy are among the fastest-growing skill areas, so AI awareness is becoming useful across many careers.</p>
+            </div>
+          </article>
+          <article class="course-detail" data-course-detail="cloud">
+            <h3>Cloud & DevOps Basics</h3>
+            <p>Start with the tools used to deploy, manage, and maintain modern software applications.</p>
+            <ul>
+              <li>Topics: Linux, Git, GitHub, cloud basics, deployment, CI/CD concepts</li>
+              <li>Mode: Tool practice and deployment demos</li>
+              <li>Best for: Web developers, final-year students, and IT support learners</li>
+            </ul>
+            <div class="course-extra">
+              <h4>What students learn</h4>
+              <p>Command line basics, version control, repositories, cloud hosting concepts, deployment flow, environment variables, and monitoring basics.</p>
+              <h4>Uses</h4>
+              <p>Useful for hosting websites, managing code, team collaboration, deploying projects, and understanding real software delivery workflows.</p>
+              <h4>Current trend</h4>
+              <p>Cloud platforms, Git workflows, and deployment knowledge are now expected in many developer, support, and operations roles.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="form-actions">
+          <a class="button primary" href="admissions.html?apply=true">Apply Now</a>
+          <button class="button light" type="button" data-close-courses>Close</button>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>Copyright 2026 Jamuna Training Institute. All rights reserved.</p>
+      <div>
+        <a href="admissions.html">Admissions</a>
+        <a href="admissions.html#fees">Fees</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

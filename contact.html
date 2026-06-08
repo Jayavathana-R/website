@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | Jamuna Training Institute</title>
+    <meta
+      name="description"
+      content="Get in touch with Jamuna Training Institute. Visit our office in Dindigul, Tamil Nadu or send an online course enquiry."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Jamuna Training Institute home">
+        <span class="brand-mark">J</span>
+        <span>
+          <strong>Jamuna Training Institute</strong>
+          <small>Learn. Practice. Grow.</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Home</button>
+          <div class="dropdown-content">
+            <a href="index.html#home">Overview</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#facilities">Facilities</a>
+            <a href="index.html#notices">Notices</a>
+            <a href="index.html#gallery">Gallery</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Courses</button>
+          <div class="dropdown-content">
+            <a href="courses.html#courses">Courses Offered</a>
+            <a href="courses.html#faculty">Faculty</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger" type="button" aria-expanded="false">Admissions</button>
+          <div class="dropdown-content">
+            <a href="admissions.html#admissions">Process</a>
+            <a href="admissions.html#fees">Fees Structure</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-link-trigger active" type="button" aria-expanded="false">Contact</button>
+          <div class="dropdown-content">
+            <a href="contact.html#contact">Office Details</a>
+            <a href="contact.html#contact">Enquiry Form</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section contact" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Visit the office or send an enquiry.</h2>
+          <p>
+            Use the details below to contact the institute or send an enquiry through the form.
+          </p>
+          <div class="contact-details">
+            <p><strong>Email:</strong> 123@gmail.com</p>
+            <p><strong>Address:</strong> Dindigul, Tamil Nadu, India</p>
+            <p><strong>Office Hours:</strong> Monday to Saturday, 9:00 AM - 7:00 PM</p>
+          </div>
+        </div>
+        <form class="enquiry-form">
+          <label>
+            Student Name
+            <input type="text" name="name" placeholder="Enter student name" required />
+          </label>
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="Enter email address" required />
+          </label>
+          <label>
+            Course Interested
+            <select name="course" required>
+              <option value="">Select course</option>
+              <option>Python Programming</option>
+              <option>Web Development</option>
+              <option>Java Programming</option>
+              <option>Data Analytics</option>
+              <option>AI & Machine Learning</option>
+              <option>Cloud & DevOps Basics</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Share your requirement"></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Enquiry</button>
+          <p class="form-note" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Copyright 2026 Jamuna Training Institute. All rights reserved.</p>
+      <div>
+        <a href="admissions.html">Admissions</a>
+        <a href="admissions.html#fees">Fees</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

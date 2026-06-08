@@ -1,0 +1,11 @@
+{
+  "name": "jamuna-training-institute-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "python server.py",
+    "dev": "python server.py",
+    "start:node": "node server.js"
+  }
+}
